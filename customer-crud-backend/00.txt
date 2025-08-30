@@ -1,0 +1,16 @@
+mkdir customer-crud-backend
+cd customer-crud-backend
+npm init -y
+npm i express cors morgan sqlite3 
+
+run backend:
+
+npm run dev
+
+
+
+# from parent folder
+npm create vite@latest customer-crud-frontend -- --template react
+cd customer-crud-frontend
+npm install
+npm i react-router-dom
